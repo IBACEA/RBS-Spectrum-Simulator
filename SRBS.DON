@@ -1,0 +1,25 @@
+ Incident particle   (He/C/D/H) : He  
+ Incident ion energy      (keV) : 2000.0   
+ Background noise coefficient   : 0.00   
+ Horizontal detector angle(deg) : 150.00   
+ Horizontal target angle  (deg) : 30.00   
+ Vertical target angle    (deg) : 10.000   
+ Detector E resolution    (keV) : 15.00   
+ Slice thickness       (micron) : 0.0002   
+ Number of layers in the sample : 3   
+ Element symbols     layer    1 : Fe Ga Te   
+ Stoechiometry                  : 0.540 0.091 0.369  
+ Normalisation                  : 1.0    
+ Density         (E22 mol./cm3) : 1.0  
+ Layer thickness       (micron) : 0.0508  
+ Element symbols     layer    2 : Pt Te
+ Stoechiometry                  : 0.33333333 0.66666667
+ Normalisation                  : 1.0
+ Density         (E22 mol./cm3) : 4.5
+ Layer thickness       (micron) : 0.00049263
+ Element symbols     layer    3 : Si C
+ Stoechiometry                  : 0.5 0.5
+ Normalisation                  : 1.0
+ Density         (E22 mol./cm3) : 9.6428
+ Layer thickness       (micron) : 1.500
+
