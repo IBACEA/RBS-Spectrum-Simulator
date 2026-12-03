@@ -15,7 +15,7 @@ All the Following files must be present in the same directory:
 - dEdxfp_C.DAT		(a file containing the stopping power of C in all elements)
 
 ### Input file description
-SRBSV91 opens an input text file "SRBS.DON" which describes the experiment and the sample:
+#### SRBSV91 opens an input text file "SRBS.DON" which describes the experiment and the sample:
 
 - For each line in this file, the first 33 characters are treated as comments.
 - The code processes the information starting from the 34th character of each line.
