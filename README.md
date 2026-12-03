@@ -1,6 +1,6 @@
 # RBS-Spectrum-Simulator
 A software that calculates an RBS energy spectrum for a two-dimensional sample.
-THe maximum incident ion energy is 2500 keV
+The maximum incident ion energy is 2500 keV
 
 ## Code description
 All the Following files must be present in the same directory:
