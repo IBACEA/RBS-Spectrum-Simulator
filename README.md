@@ -14,14 +14,14 @@ All the Following files must be present in the same directory:
 - dEdxfp_D.DAT		(a file containing the stopping power of D in all elements)
 - dEdxfp_C.DAT		(a file containing the stopping power of C in all elements)
 
-## Input file description
+### Input file description
 SRBSV91 opens an input text file "SRBS.DON" which describes the experiment and the sample:
 
 - For each line in this file, the first 33 characters are treated as comments.
 - The code processes the information starting from the 34th character of each line.
 - If you increase the length of the comment section, the code returns an error.
 		
-### The 8 first lines describe the RBS experiment as follows:
+#### The 8 first lines describe the RBS experiment as follows:
  
     Incident particle   (He/C/D/H) : He        (ion employed in the experiment) 
     Incident ion energy      (keV) : 2000.0    (ion Energy, minimum Energy is 10 keV, maximum Energy is 2500 keV)
@@ -34,11 +34,11 @@ SRBSV91 opens an input text file "SRBS.DON" which describes the experiment and t
     Slice thickness       (micron) : 0.0002    (thickness of the slice employed to calculate the stopping power in all the layers)
   	                                           (a small value increases the calculation time)
 
-### Line 9 indicates the considered number of layer in the sample (the substrate is also considered as a layer)
+#### Line 9 indicates the considered number of layer in the sample (the substrate is also considered as a layer)
  
     Number of layers in the sample : 3
 
-### Starting from line 10, there is a serie of 5 lines for each considered layers:
+#### Starting from line 10, there is a serie of 5 lines for each considered layers:
 
     Element symbols     layer    1 : Fe Ga Te   		(symbols of the elements present in the layer)
     Stoechiometry                  : 0.540 0.091 0.369  	(the stoechiometry of each element)
@@ -46,7 +46,7 @@ SRBSV91 opens an input text file "SRBS.DON" which describes the experiment and t
     Density         (E22 mol./cm3) : 5.0  			(the density of the layer expressed in E22 mol./cm3 unit)
     Layer thickness       (micron) : 0.0508 		(the thickness of the layer expressed in micron)
 
-## Output file description
+### Output file description
 SRBSV91 generates:
 
 - an output text file "RRB-full-spectrum.TXT" which corresponds to the RBS simulated spectrum
@@ -78,4 +78,3 @@ Author:
 Modified:
 
              December 3, 2026
-
